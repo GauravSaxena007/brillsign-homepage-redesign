@@ -3,10 +3,6 @@ import { ArrowRight, Check, LockKeyhole, ShieldCheck } from 'lucide-react'
 function SecureDocument() {
   return (
     <div className="visual-wrap" aria-label="Illustration of an encrypted, signed and verified document" role="img">
-      <div className="visual-orbit orbit-one" />
-      <div className="visual-orbit orbit-two" />
-      <span className="node node-a" /><span className="node node-b" />
-      <span className="node node-c" /><span className="node node-d" />
       <div className="doc-card">
         <div className="doc-topline">
           <span className="doc-file"><span className="file-icon">B</span> mutual-agreement.pdf</span>
@@ -33,8 +29,10 @@ function SecureDocument() {
         </div>
         <div className="doc-encryption"><span className="encryption-dot"><LockKeyhole size={12} /></span><span>End-to-end encrypted</span><span className="live-dot" /></div>
       </div>
-      <div className="float-chip chip-encrypt"><span className="chip-icon"><LockKeyhole size={14} /></span><span><b>Encrypted locally</b><small>AES-256 protection</small></span><Check size={15} className="chip-check" /></div>
-      <div className="float-chip chip-seal"><span className="seal-icon"><ShieldCheck size={16} /></span><span><b>Document sealed</b><small>SHA-256 verified</small></span></div>
+      <div className="document-status">
+        <span><LockKeyhole size={14} /><b>Encrypted locally</b><small>AES-256 protection</small></span>
+        <span><ShieldCheck size={15} /><b>Document sealed</b><small>SHA-256 verified</small></span>
+      </div>
       <div className="visual-label"><span /> PRIVATE BY DESIGN</div>
     </div>
   )
